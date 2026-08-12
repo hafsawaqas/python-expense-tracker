@@ -56,4 +56,4 @@ CLI interface preview coming soon.
 👩‍💻 Author
 Hafsa waqas
 
-Building practical Python applications and expanding into Django backend development.
+Building practical Python applications.
